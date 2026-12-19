@@ -1,6 +1,11 @@
 # Bank Ide Cerita — YouTube Shorts Renungan & Horor
 
-Pilih nomor ceritanya (misalnya "pakai B3"). Setelah dipilih, saya buatkan naskah lengkap, style brief, dan rundown dulu, baru masuk produksi.
+> [!NOTE]
+> **Status Produksi Terakhir:** Sampai dengan **Episode 35 (`G6` — Bekal Doa Ibu di Terminal)** *(Engine 3D V6 + Karakter V6.5)*.
+> - **Sudah di-generate:** **35 episode (`Ep 1 – Ep 35`)** — semuanya sudah ditandai di tabel ringkasan dan label `[Ep XX — Selesai]` pada masing-masing judul cerita di bawah.
+> - **Belum di-generate (tersisa 4 ide):** `A4`, `B2`, `E2`, dan `G5`.
+
+Pilih nomor ceritanya (misalnya "pakai A4"). Setelah dipilih, saya buatkan naskah lengkap, style brief, dan rundown dulu, baru masuk produksi.
 
 **Aturan main file ini:**
 - Cerita ditulis bebas, tidak dibatasi aset yang sudah ada. HP, kendaraan, keramaian, gedung, hewan, apa pun boleh kalau ceritanya butuh.

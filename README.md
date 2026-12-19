@@ -1,6 +1,8 @@
 # remotion-renungan
 
-Template proyek **Remotion (`1080×1920 @ 30fps`)** hasil bedah gaya di `../desain.md` (*3D Cel-Shaded / Toon Stickman Storytelling — Renungan Psikologi*), lengkap dengan **engine 3D Cel-Shaded V2/V3 (`@remotion/three`)** dan 9 episode final utuh siap pakai/render.
+> **Status Produksi Terakhir:** Sudah sampai **Episode 35 (`G6` — Bekal Doa Ibu di Terminal)** menggunakan **Engine 3D V6 + Karakter V6.5**. Lihat daftar lengkap episode `1–35` dan sisa ide cerita di [`ide-cerita.md`](./ide-cerita.md), serta contoh video hasil render di [`samples/ep035-bekal-doa-ibu-terminal.mp4`](./samples/ep035-bekal-doa-ibu-terminal.mp4).
+
+Template proyek **Remotion (`1080×1920 @ 30fps`)** hasil bedah gaya di `../desain.md` (*3D Cel-Shaded / Toon Stickman Storytelling — Renungan Psikologi*), lengkap dengan **engine 3D Cel-Shaded V2–V6.5 (`@remotion/three`)** dan 35 episode final utuh (`Ep 1 – Ep 35`) siap pakai/render.
 
 ## Komposisi yang Tersedia
 
